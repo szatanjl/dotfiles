@@ -594,7 +594,7 @@ nnoremap <silent> # :<c-u>call Match(v:count, "")<cr>
 nnoremap <silent> <c-f> :syntax sync fromstart<cr>:call FoldUpdate()<cr>
 
 " SPACE toggle fold ,SPACE focus
-nnoremap <silent> <space> :normal! <c-r>=(get(w:, 'foldmethod', &foldmethod) == 'syntax' ? 'zA' : 'za')<cr><cr>
+nnoremap <silent> <space> :normal! <c-r>=(get(w:, 'foldmethod', &foldmethod) == 'syntax' ? 'za' : 'za')<cr><cr>
 nnoremap <silent> ,<space> :normal! zM<c-r>=(get(w:, 'foldmethod', &foldmethod) == 'syntax' ? 'zO' : 'zv')<cr>zz<cr>
 
 " < > shift indent left/right
@@ -709,7 +709,13 @@ endfunction
 function! s:ft_rust() abort
 	let b:matchcase=1
 	let w:foldmethod='syntax'
-	setlocal shiftwidth=4 expandtab
+	setlocal shiftwidth=0 noexpandtab
+endfunction
+
+function! s:ft_solidity() abort
+	let b:matchcase=1
+	let w:foldmethod='syntax'
+	setlocal shiftwidth=0 noexpandtab
 endfunction
 " }}}
 autocmd VIMRC FileType *
