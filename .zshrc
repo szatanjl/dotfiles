@@ -205,7 +205,7 @@ h() { fc -l 0 | grep -- "$1"; }
 d() { dirs -lv | grep -- "$1"; }
 # }}}
 # view {{{
-alias v='bat -Pr :50 --style=rule,header,numbers --tabs 8 --'
+alias v='bat -Pr :60 --style=rule,header,numbers --tabs 8 --'
 # }}}
 # sudo {{{
 alias sudo='sudo '  # pass aliases over sudo
