@@ -17,6 +17,8 @@ if [ -n "${XDG_DATA_HOME:-${HOME-}}" ]; then
 	       -o HDMI-A-1 -i "${wallpapers}/32x9" &
 fi
 
+firefox &
+
 wlsunset -t 3500 -T 6500 -l "${LATITUDE}" -L "${LONGITUDE}" 2>&1 |
 if [ -n "${XDG_RUNTIME_DIR:-${XDG_CACHE_HOME:-${HOME-}}}" ]; then
 	fname="${XDG_RUNTIME_DIR:-${XDG_CACHE_HOME:-${HOME}/.cache}}/dwl-temperature"
