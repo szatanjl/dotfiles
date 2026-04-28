@@ -212,4 +212,7 @@ alias cal='cal -my'
 t2d() { date -ud "@$1" '+%Y-%m-%d %H:%M:%S'; }
 d2t() { date -ud "$*" '+%s'; }
 # }}}
+# lsblk {{{
+alias lsblk='lsblk -o NAME,START,SIZE,TYPE,FSTYPE,LABEL,UUID,MOUNTPOINTS'
+# }}}
 # }}}
