@@ -286,4 +286,12 @@ alias gx='mv .git/objects/pack/pack-* . && \
 # blame bisect clean clone cherry-pick describe stash tag submodule
 # TODO git log --follow -L<n,m:file> -- <file>
 # }}}
+# docker {{{
+alias dl='docker images'
+alias dll='docker images -a'
+alias dc='docker container ls -a'
+alias dp='docker ps'
+alias dk='docker kill'
+alias dgc='docker system prune -af && docker volume prune -a'
+# }}}
 # }}}
