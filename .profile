@@ -10,8 +10,15 @@ export EDITOR=vim
 export VISUAL=vim
 export BROWSER=firefox
 
+CONFIG="${XDG_CONFIG_HOME:-${HOME}/.config}"
 STATE="${XDG_STATE_HOME:-${HOME}/.local/state}"
+CACHE="${XDG_CACHE_HOME:-${HOME}/.cache}"
 
 export LESSHISTFILE=-
 export CALCHISTFILE="${STATE}/calc/history"
 export _JAVA_AWT_WM_NONREPARENTING=1
+
+if [ -z "${WAYLAND_DISPLAY-}" ] && [ -z "${DISPLAY-}" ] && [ "$(tty)" = /dev/tty1 ]; then
+	mv -f -- "${CACHE}/dwl.log" "${CACHE}/dwl.log.old"
+	exec dwl -s "${CONFIG}/dwlrc" > "${CACHE}/dwl.log" 2>&1
+fi
