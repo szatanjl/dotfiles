@@ -1,0 +1,21 @@
+[includeIf "gitdir:~/docs/"]
+	path = users/docs
+[includeIf "gitdir:~/img/"]
+	path = users/img
+[includeIf "gitdir:~/projects/"]
+	path = users/projects
+[includeIf "gitdir:~/work/"]
+	path = users/work
+
+[init]
+	defaultBranch = main
+[merge]
+	conflictstyle = zdiff3
+[core]
+	pager = delta
+[delta]
+	navigate = true
+	line-numbers = true
+	side-by-side = false
+[tig]
+	history-size = 0
