@@ -5,3 +5,11 @@ gsettings set org.gnome.desktop.interface gtk-theme    'Arc-Dark'
 gsettings set org.gnome.desktop.interface icon-theme   'Papirus-Dark'
 gsettings set org.gnome.desktop.interface font-name    'DejaVu 12'
 gsettings set org.gnome.desktop.privacy remember-recent-files false
+
+if [ -n "${XDG_DATA_HOME:-${HOME-}}" ]; then
+	wallpapers="${XDG_DATA_HOME:-${HOME}/.local/share}/wallpapers"
+	swaybg             -i "${wallpapers}/16x9" \
+	       -o DP-1     -i "${wallpapers}/32x9" \
+	       -o DP-2     -i "${wallpapers}/32x9" \
+	       -o HDMI-A-1 -i "${wallpapers}/32x9"
+fi
