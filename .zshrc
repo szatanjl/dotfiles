@@ -165,4 +165,7 @@ alias l='ls -Av'
 alias ll='ls -Avlh'
 alias lt='tree -av --dirsfirst'
 # }}}
+# du {{{
+alias ds='dust -r --print-errors'
+# }}}
 # }}}
