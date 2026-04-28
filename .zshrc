@@ -215,4 +215,7 @@ d2t() { date -ud "$*" '+%s'; }
 # lsblk {{{
 alias lsblk='lsblk -o NAME,START,SIZE,TYPE,FSTYPE,LABEL,UUID,MOUNTPOINTS'
 # }}}
+# sudo {{{
+alias sudo='sudo '  # pass aliases over sudo
+# }}}
 # }}}
