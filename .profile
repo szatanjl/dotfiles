@@ -10,4 +10,7 @@ export EDITOR=vim
 export VISUAL=vim
 export BROWSER=firefox
 
+STATE="${XDG_STATE_HOME:-${HOME}/.local/state}"
+
 export LESSHISTFILE=-
+export CALCHISTFILE="${STATE}/calc/history"
