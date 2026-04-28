@@ -207,4 +207,9 @@ d() { dirs -lv | grep -- "$1"; }
 # view {{{
 alias v='bat -Pr :60 --style=rule,header,numbers --tabs 8 --'
 # }}}
+# date {{{
+alias cal='cal -my'
+t2d() { date -ud "@$1" '+%Y-%m-%d %H:%M:%S'; }
+d2t() { date -ud "$*" '+%s'; }
+# }}}
 # }}}
