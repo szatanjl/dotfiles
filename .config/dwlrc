@@ -1,5 +1,8 @@
 #!/bin/sh -Ceu
 
+LATITUDE=51.1
+LONGITUDE=17.0
+
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 gsettings set org.gnome.desktop.interface gtk-theme    'Arc-Dark'
 gsettings set org.gnome.desktop.interface icon-theme   'Papirus-Dark'
@@ -11,5 +14,15 @@ if [ -n "${XDG_DATA_HOME:-${HOME-}}" ]; then
 	swaybg             -i "${wallpapers}/16x9" \
 	       -o DP-1     -i "${wallpapers}/32x9" \
 	       -o DP-2     -i "${wallpapers}/32x9" \
-	       -o HDMI-A-1 -i "${wallpapers}/32x9"
+	       -o HDMI-A-1 -i "${wallpapers}/32x9" &
+fi
+
+wlsunset -t 3500 -T 6500 -l "${LATITUDE}" -L "${LONGITUDE}" 2>&1 |
+if [ -n "${XDG_RUNTIME_DIR:-${XDG_CACHE_HOME:-${HOME-}}}" ]; then
+	fname="${XDG_RUNTIME_DIR:-${XDG_CACHE_HOME:-${HOME}/.cache}}/dwl-temperature"
+	while read -r _s _t _ temperature _; do
+		if [ "${_s}" = setting ] && [ "${_t}" = temperature ]; then
+			printf '%u\n' "${temperature}" >| "${fname}"
+		fi
+	done
 fi
