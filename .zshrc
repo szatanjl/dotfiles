@@ -308,4 +308,8 @@ alias ldga='ledg_assets; echo; ledg_pln; echo; ledg_eur; echo; ledg_iwda'
 alias p0='picocom -s "sb -vv" -b 115200 /dev/ttyUSB0'
 alias p1='picocom -s "sb -vv" -b 921600 /dev/ttyUSB0'
 # }}}
+# ffmpeg {{{
+video_downscale() { ffmpeg -i "$1" -c:v libx265 -c:a copy -s 1920x1080 -r 30 "$2"; }
+video_downscale_pion() { ffmpeg -i "$1" -c:v libx265 -c:a copy -s 1080x1920 -r 30 "$2"; }
+# }}}
 # }}}
