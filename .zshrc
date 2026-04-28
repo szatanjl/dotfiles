@@ -159,4 +159,10 @@ setopt aliases
 alias -- -='cd -'
 alias -- -2='cd -2'
 # }}}
+# ls {{{
+alias ls='ls --color --group-directories-first'
+alias l='ls -Av'
+alias ll='ls -Avlh'
+alias lt='tree -av --dirsfirst'
+# }}}
 # }}}
