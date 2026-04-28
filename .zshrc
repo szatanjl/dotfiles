@@ -294,4 +294,14 @@ alias dp='docker ps'
 alias dk='docker kill'
 alias dgc='docker system prune -af && docker volume prune -a'
 # }}}
+# ledger {{{
+alias ledg='cat *.prices.ldg *.ledger.ldg | ledger --pedantic --check-payees -f *.accounts.ldg -f - balance'
+alias ledg_assets='ledg \( "^assets" and not ":business:" \) or "^debts"'
+alias ledg_pln='ledg_assets -X PLN'
+alias ledg_eur='ledg_assets -X EUR'
+alias ledg_iwda='ledg_assets -X IWDA'
+
+alias ldg='ledg "^assets" "^debts"'
+alias ldga='ledg_assets; echo; ledg_pln; echo; ledg_eur; echo; ledg_iwda'
+# }}}
 # }}}
