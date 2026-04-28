@@ -185,4 +185,8 @@ alias z='pack'
 compdef _files unpack
 compdef _files pack
 # }}}
+# find {{{
+alias f='fd -LH'
+ft() { fd -LH "$@" | tree --fromfile; }
+# }}}
 # }}}
