@@ -204,4 +204,7 @@ alias kk='kill -s KILL --'
 h() { fc -l 0 | grep -- "$1"; }
 d() { dirs -lv | grep -- "$1"; }
 # }}}
+# view {{{
+alias v='bat -Pr :60 --style=rule,header,numbers --tabs 8 --'
+# }}}
 # }}}
