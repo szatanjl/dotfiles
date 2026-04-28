@@ -168,4 +168,14 @@ alias lt='tree -av --dirsfirst'
 # du {{{
 alias ds='dust -r --print-errors'
 # }}}
+# fs {{{
+alias cp='cp -RPf --'
+alias cpr='rsync -ahh --info=progress2 --partial-dir=.rsync --'
+alias lh='ln -fL --'
+alias ln='ln -fs --'
+alias mkdir='mkdir -p --'
+alias mv='mv -f --'
+alias rm='rm -Rf --'
+alias rmdir='rmdir --'
+# }}}
 # }}}
