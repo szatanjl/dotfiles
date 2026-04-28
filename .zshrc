@@ -189,4 +189,9 @@ compdef _files pack
 alias f='fd -LH'
 ft() { fd -LH "$@" | tree --fromfile; }
 # }}}
+# grep {{{
+alias grep='grep --color'
+alias s='rg -Ln. --binary --sort=path'
+alias ss='s --no-ignore'
+# }}}
 # }}}
