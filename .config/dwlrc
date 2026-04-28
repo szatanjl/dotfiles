@@ -1,1 +1,7 @@
 #!/bin/sh -Ceu
+
+gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+gsettings set org.gnome.desktop.interface gtk-theme    'Arc-Dark'
+gsettings set org.gnome.desktop.interface icon-theme   'Papirus-Dark'
+gsettings set org.gnome.desktop.interface font-name    'DejaVu 12'
+gsettings set org.gnome.desktop.privacy remember-recent-files false
