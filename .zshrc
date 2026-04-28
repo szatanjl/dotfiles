@@ -304,4 +304,8 @@ alias ledg_iwda='ledg_assets -X IWDA'
 alias ldg='ledg "^assets" "^debts"'
 alias ldga='ledg_assets; echo; ledg_pln; echo; ledg_eur; echo; ledg_iwda'
 # }}}
+# picocom {{{
+alias p0='picocom -s "sb -vv" -b 115200 /dev/ttyUSB0'
+alias p1='picocom -s "sb -vv" -b 921600 /dev/ttyUSB0'
+# }}}
 # }}}
