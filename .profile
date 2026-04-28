@@ -14,3 +14,4 @@ STATE="${XDG_STATE_HOME:-${HOME}/.local/state}"
 
 export LESSHISTFILE=-
 export CALCHISTFILE="${STATE}/calc/history"
+export _JAVA_AWT_WM_NONREPARENTING=1
